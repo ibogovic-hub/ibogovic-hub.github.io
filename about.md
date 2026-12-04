@@ -43,14 +43,11 @@ Known for calm execution under pressure, risk-aware prioritisation, clear commun
 ### Manager, IT Engineering
 **Open Systems AG** · Zürich · *Feb 2025 – Present*
 
-- Lead Internal IT Engineering and Operations — five engineers (operations and engineering) plus external partners
+- Lead Internal IT Engineering and Operations — four FTEs plus contractors
 - Accountable for service ownership, architecture direction, delivery planning and go-live readiness
-- Led the IT delivery of Claude (Desktop and Code) on AWS Bedrock in the Zurich region: zero-trust access, Entra ID sign-in, macOS MDM rollout and support
-- Run Microsoft 365 Copilot for 200 licensed users, with Graph-based adoption reporting for management
-- Delivered the datacentre network refresh (Cisco Catalyst and Meraki across three sites, completed 2026)
-- Drive the datacentre exit towards Azure and Entra ID, including the storage and backup transition
-- Security and compliance work: CASB, endpoint hardening, Defender, Microsoft Sentinel onboarding
-- Own engineering escalation paths; contribute to staffing, promotion and budget decisions
+- Drive resilient internal platforms across Linux, NetApp, Veeam, networking, firewalls, endpoint tooling and M365
+- Own engineering escalation paths for complex incidents and problems
+- Contribute to staffing and resource allocation decisions
 - Continue hands-on 3rd-level Mission Control duties including Change and Incident Management
 
 ### Senior IT Systems Engineer
@@ -58,7 +55,6 @@ Known for calm execution under pressure, risk-aware prioritisation, clear commun
 
 - Technical lead for Linux infrastructure, Veeam, NetApp, networking and firewall services
 - Led LAN/WAN/Wi-Fi refresh including Cisco backbone modernisation and Juniper-to-Cisco migration planning
-- Backup refresh: NetApp SnapLock vaults and hardened, immutable Veeam Linux repositories
 - Delivered lifecycle work for SUSE Manager, Veeam, NetApp, Palo Alto and ZTNA integrations
 - Supported three datacentre locations
 - Certified Mission Control Engineer — 24×7 operational support across 180+ countries
@@ -108,7 +104,7 @@ Known for calm execution under pressure, risk-aware prioritisation, clear commun
 |---|---|
 | Security & Networking | Cisco · Palo Alto Networks · Fortinet · Juniper · WatchGuard · CheckPoint · SD-WAN · SASE · ZTNA · SSE · FWaaS |
 | Infrastructure | Linux (Ubuntu, RHEL, SUSE) · Windows Server · VMware · KVM · Hyper-V · NetApp · Veeam · Docker |
-| Cloud & Productivity | Microsoft Azure · Microsoft 365 · Entra ID · M365 Copilot · AWS Bedrock · Jamf Pro · Microsoft Sentinel · Defender · ServiceNow |
+| Cloud & Productivity | Microsoft Azure · Microsoft 365 · Entra ID · SharePoint · ServiceNow |
 | Automation | Python · Ansible · Terraform · SaltStack · PowerShell · Bash |
 | Wireless | Cisco Meraki · Aruba · Ruckus · Starlink |
 | Processes | ITIL · Incident Management · Change Management · Problem Management · 24×7 NOC/MC |
@@ -137,7 +133,7 @@ Known for calm execution under pressure, risk-aware prioritisation, clear commun
 |---|---|
 | Croatian | Native |
 | English | Professional / Business Fluent |
-| German | B2 (integration course completed) |
+| German | Professional Working Proficiency (B2) |
 
 ---
 
@@ -145,12 +141,6 @@ Known for calm execution under pressure, risk-aware prioritisation, clear commun
 
 - **Cisco Networking Academy / CCNA** — 2009
 - **School for Hospitality** — 1996–1999
-
----
-
-## Talks
-
-- **Go Agentic, Ship Apps on K8s Faster** — Cloud Native Computing Meetup Switzerland, Zürich, November 2026 (with Marco Kuendig, copebit). Rolling out Claude on AWS Bedrock in an enterprise, told as a change-management story.
 
 ---
 
