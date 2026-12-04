@@ -43,11 +43,12 @@ Known for calm execution under pressure, risk-aware prioritisation, clear commun
 ### Manager, IT Engineering
 **Open Systems AG** · Zürich · *Feb 2025 – Present*
 
-- Lead Internal IT Engineering and Operations — four FTEs plus contractors
+- Lead Internal IT Engineering and Operations — two teams (engineering and operations), five engineers, plus external partners
 - Accountable for service ownership, architecture direction, delivery planning and go-live readiness
-- Drive resilient internal platforms across Linux, NetApp, Veeam, networking, firewalls, endpoint tooling and M365
-- Own engineering escalation paths for complex incidents and problems
-- Contribute to staffing and resource allocation decisions
+- Drive the move of internal services from on-premises to hybrid cloud (Azure and Entra ID)
+- Delivered a multi-site datacentre network refresh (completed 2026)
+- Enterprise AI enablement: secure rollout of AI assistants for employees, together with Security
+- Own engineering escalation paths; contribute to staffing and resource decisions
 - Continue hands-on 3rd-level Mission Control duties including Change and Incident Management
 
 ### Senior IT Systems Engineer
@@ -133,7 +134,7 @@ Known for calm execution under pressure, risk-aware prioritisation, clear commun
 |---|---|
 | Croatian | Native |
 | English | Professional / Business Fluent |
-| German | Professional Working Proficiency (B2) |
+| German | B2 (integration course completed) |
 
 ---
 
@@ -141,6 +142,12 @@ Known for calm execution under pressure, risk-aware prioritisation, clear commun
 
 - **Cisco Networking Academy / CCNA** — 2009
 - **School for Hospitality** — 1996–1999
+
+---
+
+## Talks
+
+- **Go Agentic, Ship Apps on K8s Faster** — Cloud Native Computing Meetup Switzerland, Zürich, November 2026 (co-speaker). Rolling out agentic AI in an enterprise, told as a change-management story.
 
 ---
 
