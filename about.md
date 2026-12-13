@@ -18,7 +18,9 @@ aside:
 
 ## Executive Profile
 
-IT Engineering leader with 15+ years translating complex infrastructure, cybersecurity and operational requirements into reliable, governed and scalable internal services. Currently leading Internal IT Engineering at **Open Systems AG** — combining service ownership, people leadership, architecture direction, execution control and senior decision-making for business-critical platforms deployed across 180+ countries.
+IT Engineering leader with 15+ years translating complex infrastructure, cybersecurity and operational requirements into reliable, governed and scalable internal services. Currently leading Internal IT Engineering at **Open Systems AG** — with full ownership of the department: people, budget (~CHF 500k a year), vendor contracts and IT hiring across Zürich, the US and India, for business-critical platforms deployed across 180+ countries.
+
+Recent results: a datacentre exit to the cloud with zero downtime, AI integrated across the company in four months, and ISO 27001 and SOC 2 audits passed three years running. PMP-certified (2025).
 
 Known for calm execution under pressure, risk-aware prioritisation, clear communication and turning technical complexity into structured operating models, resilient services and practical delivery plans. Background spans secure connectivity, datacentre transformation, compliance initiatives, MC/NOC operations, vendor coordination and cross-functional delivery.
 
@@ -43,13 +45,14 @@ Known for calm execution under pressure, risk-aware prioritisation, clear commun
 ### Manager, IT Engineering
 **Open Systems AG** · Zürich · *Feb 2025 – Present*
 
-- Lead Internal IT Engineering and Operations — two teams (engineering and operations), five engineers, plus external partners
-- Accountable for service ownership, architecture direction, delivery planning and go-live readiness
-- Drive the move of internal services from on-premises to hybrid cloud (Azure and Entra ID)
-- Delivered a multi-site datacentre network refresh (completed 2026)
-- Enterprise AI enablement: secure rollout of AI assistants for employees, together with Security
-- Own engineering escalation paths; contribute to staffing and resource decisions
-- Continue hands-on 3rd-level Mission Control duties including Change and Incident Management
+- Head Internal IT Engineering and Operations — two teams, five direct reports, three external partners; building out a team in India
+- Own the department budget (~CHF 500k a year), contracts and 5–8 strategic vendors
+- Responsible for all IT hiring across Zürich, the US and India
+- Integrated AI across the company in four months — governed AI assistant platform with dedicated MCP connectors, single sign-on, device-managed rollout of AI agents and AI traffic inspection, together with Security
+- Datacentre exit to Azure and Entra ID with zero downtime; reused our own public IP ranges in the cloud (BYOIP), saving ~CHF 40k per /26 range
+- Multi-site network refresh to Cisco Catalyst and Meraki (completed 2026): 99% wireless office network, over 60% of network devices decommissioned
+- IT owner of the ISO 27001 and SOC 2 controls — passed three consecutive years
+- Cloud governance and automation: AWS governance, Terraform and GitOps, cloud DNS, servers behind ZTNA; shape the ITSM roadmap (ServiceNow, CMDB)
 
 ### Senior IT Systems Engineer
 **Open Systems AG** · Zürich · *Nov 2022 – Jan 2025*
@@ -116,6 +119,8 @@ Known for calm execution under pressure, risk-aware prioritisation, clear commun
 
 | Credential | Issuer | Year |
 |---|---|---|
+| PMP – Project Management Professional | PMI | 2025 |
+| ITIL (Version 5) Foundation | PeopleCert | planned 2027 |
 | MCSE: Cloud Platform & Infrastructure | Microsoft | 2016 |
 | MCSE: Server Infrastructure | Microsoft | 2013 |
 | MCSA: Windows Server 2012 / 2008 | Microsoft | – |
@@ -125,6 +130,8 @@ Known for calm execution under pressure, risk-aware prioritisation, clear commun
 | CCNA / CCNA R&S / CCNA Security | Cisco | – |
 | NSE4 Network Security Professional | Fortinet | 2021 |
 | NSE2 Network Security Associate | Fortinet | 2021 |
+
+30+ technical certifications in total; full list on request.
 
 ---
 
@@ -140,6 +147,7 @@ Known for calm execution under pressure, risk-aware prioritisation, clear commun
 
 ## Education
 
+- **Continuing professional education** — PMP (2025), ITIL V5 (planned 2027), 30+ vendor certifications
 - **Cisco Networking Academy / CCNA** — 2009
 - **School for Hospitality** — 1996–1999
 
